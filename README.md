@@ -5,10 +5,10 @@ A responsive web application built using Flask, SQLite, HTML, CSS, and JavaScrip
 ## Screenshots
 
 ### Desktop View
-![Desktop Screenshot](desktop-screenshot.png)
+![Desktop Screenshot](./desktop-screenshot.png)
 
 ### Mobile View
-![Mobile Screenshot](mobile-screenshot.png)
+![Mobile Screenshot](./mobile-screenshot.png)
 
 ## Features
 
